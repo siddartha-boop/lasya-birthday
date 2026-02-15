@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday Bestie 🎂</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        .slide {
+            height: 100vh;
+            width: 100%;
+            display: none;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            color: white;
+            padding: 20px;
+        }
+
+        .active { display: flex; }
+
+        h1 { font-size: 40px; margin-bottom: 20px; }
+        p { font-size: 20px; max-width: 700px; }
+
+        img {
+            width: 260px;
+            height: 260px;
+            border-radius: 20px;
+            margin: 20px;
+            object-fit: cover;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+
+        button {
+            padding: 10px 25px;
+            font-size: 18px;
+            border-radius: 20px;
+            border: none;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        #slide1 { background: linear-gradient(to right, #36d1dc, #5b86e5); }
+        #slide2 { background: linear-gradient(to right, #ff9966, #ff5e62); }
+        #slide3 { background: linear-gradient(to right, #11998e, #38ef7d); }
+        #slide4 { background: linear-gradient(to right, #ee0979, #ff6a00); }
+    </style>
+</head>
+<body>
+
+<div id="slide1" class="slide active">
+    <h1>Happy Birthday My Best Friend 🎂</h1>
+    <img src="IMG_20260129_224811.jpg">
+    <p>Lasya 💛 Nuvvu naa life lo ochina best friend. Nee friendship naa biggest blessing. Always stay happy & smiling 😊</p>
+    <button onclick="nextSlide()">Next ➡</button>
+</div>
+
+<div id="slide2" class="slide">
+    <h1>My Constant Support 🌟</h1>
+    <img src="IMG_20240718_195803.jpg">
+    <p>Naa ups & downs anni lo natho unnav. Nuvvu unte confidence automatic ga vastundi. Thank you for being my strength 💕</p>
+    <button onclick="nextSlide()">Next ➡</button>
+</div>
+
+<div id="slide3" class="slide">
+    <h1>Memories Forever 📸</h1>
+    <img src="IMG_20240718_195751.jpg">
+    <p>Mana memories anni priceless. Laughs, fights, talks… anni special. Inka chala memories create cheddam 🎉</p>
+    <button onclick="nextSlide()">Next ➡</button>
+</div>
+
+<div id="slide4" class="slide">
+    <h1>Forever Besties 💛</h1>
+    <img src="IMG_20251003_000050.jpg">
+    <p>Life lo ekkadiki vellina mana friendship strong ga undali. Happy Birthday once again my bestie 💫</p>
+    <h2>🎉 Stay Blessed & Keep Smiling 🎉</h2>
+</div>
+
+<script>
+let current = 1;
+
+function nextSlide() {
+    document.getElementById("slide" + current).classList.remove("active");
+    current++;
+    if(current <= 4){
+        document.getElementById("slide" + current).classList.add("active");
+    }
+}
+</script>
+
+</body>
+</html>
